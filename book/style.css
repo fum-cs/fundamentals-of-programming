@@ -317,6 +317,16 @@ main div:has(> .myst-fm-author-col)::after {
 .myst-fm-author-icon-link { color: inherit; }
 
 
+.sidebar-logo-dark {
+  display: none;
+}
+.dark .sidebar-logo-light {
+  display: none;
+}
+.dark .sidebar-logo-dark {
+  display: block;
+}
+
 [class*="sidebar" i] img[alt*="لوگو"] {
   max-width: 90px;
   height: auto;
